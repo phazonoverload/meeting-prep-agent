@@ -1,0 +1,48 @@
+{
+	"actorSpecification": 1,
+	"fields": {},
+	"views": {
+		"overview": {
+			"title": "Briefing Overview",
+			"transformation": {
+				"fields": [
+					"meetingSummary",
+					"attendees",
+					"companySnapshot",
+					"suggestedTalkingPoints",
+					"openQuestions",
+					"sources"
+				]
+			},
+			"display": {
+				"component": "table",
+				"properties": {
+					"meetingSummary": {
+						"label": "Meeting Summary",
+						"format": "text"
+					},
+					"attendees": {
+						"label": "Attendees",
+						"format": "object"
+					},
+					"companySnapshot": {
+						"label": "Company",
+						"format": "object"
+					},
+					"suggestedTalkingPoints": {
+						"label": "Talking Points",
+						"format": "array"
+					},
+					"openQuestions": {
+						"label": "Open Questions",
+						"format": "array"
+					},
+					"sources": {
+						"label": "Sources",
+						"format": "array"
+					}
+				}
+			}
+		}
+	}
+}

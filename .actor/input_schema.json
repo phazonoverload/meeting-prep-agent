@@ -1,0 +1,43 @@
+{
+	"title": "Meeting Prep Agent Input",
+	"type": "object",
+	"schemaVersion": 1,
+	"properties": {
+		"attendeeName": {
+			"title": "Attendee Name",
+			"type": "string",
+			"description": "Full name of the person you're meeting with",
+			"editor": "textfield",
+			"prefill": "Jana Dvořák"
+		},
+		"company": {
+			"title": "Company",
+			"type": "string",
+			"description": "Company or organization the attendee works for",
+			"editor": "textfield",
+			"prefill": "Productboard"
+		},
+		"role": {
+			"title": "Role (optional)",
+			"type": "string",
+			"description": "Attendee's job title or role (helps improve research accuracy)",
+			"editor": "textfield",
+			"prefill": "VP of Product"
+		},
+		"linkedinUrl": {
+			"title": "LinkedIn URL (optional)",
+			"type": "string",
+			"description": "LinkedIn profile URL (skips the Google search step if provided)",
+			"editor": "textfield",
+			"prefill": "https://linkedin.com/in/jana-dvorak"
+		},
+		"meetingContext": {
+			"title": "Meeting Context (optional)",
+			"type": "string",
+			"description": "What the meeting is about (improves briefing relevance)",
+			"editor": "textarea",
+			"prefill": "Partnership discussion re: data licensing"
+		},
+	},
+	"required": ["attendeeName", "company"]
+}

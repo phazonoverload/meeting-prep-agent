@@ -1,0 +1,16 @@
+{
+	"actorOutputSchemaVersion": 1,
+	"title": "Meeting Prep Agent Output",
+	"properties": {
+		"briefing": {
+			"type": "string",
+			"title": "Briefing Document",
+			"template": "{{links.apiDefaultKeyValueStoreUrl}}/records/briefing.md"
+		},
+		"dataset": {
+			"type": "string",
+			"title": "Dataset (JSON)",
+			"template": "{{links.apiDefaultDatasetUrl}}/items"
+		}
+	}
+}

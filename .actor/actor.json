@@ -1,0 +1,24 @@
+{
+	"$schema": "https://apify.com/schemas/v1/actor.ide.json",
+	"actorSpecification": 1,
+	"name": "meeting-prep-agent",
+	"title": "Meeting Prep Agent",
+	"description": "Given a meeting invitation, researches each attendee and their company, then synthesises everything into a structured briefing document you can read in 2 minutes.",
+	"version": "1.0",
+	"buildTag": "latest",
+	"meta": {
+		"templateId": "ts-empty",
+		"generatedBy": "OpenCode with DeepSeek V4 Flash"
+	},
+	"env": {
+		"OPENROUTER_MODEL": {
+			"description": "OpenRouter model identifier for AI synthesis",
+			"default": "deepseek/deepseek-v4-flash"
+		}
+	},
+	"dockerfile": "../Dockerfile",
+	"storages": {
+		"dataset": "./dataset_schema.json",
+		"keyValueStore": "./key_value_store_schema.json"
+	}
+}
