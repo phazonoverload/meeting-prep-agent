@@ -37,7 +37,7 @@
 			"description": "What the meeting is about (improves briefing relevance)",
 			"editor": "textarea",
 			"prefill": "Partnership discussion re: data licensing"
-		},
+		}
 	},
 	"required": ["attendeeName", "company"]
 }
